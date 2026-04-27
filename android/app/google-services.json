@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "256534313324",
+    "project_id": "serene-8a9ce",
+    "storage_bucket": "serene-8a9ce.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:256534313324:android:08c119c628c3219fd91b49",
+        "android_client_info": {
+          "package_name": "com.example.serene"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "256534313324-7c99rpqpt41pq6ds3rjbjekeng3634c5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.serene",
+            "certificate_hash": "c1d82d3844cead81b2d41b9f7ce2e5b67240ed96"
+          }
+        },
+        {
+          "client_id": "256534313324-s7q961fs7833g50lg78jfk2jsrk1pkel.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHB8aON2Fo5IdhDbC5toYOA0rSQfh90I0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "256534313324-s7q961fs7833g50lg78jfk2jsrk1pkel.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
